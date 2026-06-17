@@ -1,0 +1,45 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aliceblue;
+}
+.slider{
+    width: 800px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.sliders{
+    width: 400%;
+    animation: slide 8s infinite;
+    display: flex;
+}
+.sliders img{
+    width: 800px;
+    height: 400px;
+    object-fit: cover;
+}
+
+@keyframes slide{
+    0%,20%{ transform: translateX(0);
+    }
+    25%,45%{
+    transform: translateX(-800px);
+    }
+        50%,70%{
+    transform: translateX(-1600px);
+    }    
+        75%,95%{
+    transform: translateX(-2400px);
+    }
+        100%{
+    transform: translateX(0);
+    }
+}
